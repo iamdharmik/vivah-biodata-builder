@@ -58,3 +58,7 @@ Double-click `index.html` to open it directly in Chrome, Edge, Firefox, or Safar
 - **4 Languages**: English, Hindi (`हिन्दी`), Gujarati (`ગુજરાતી`), and Marathi (`मराठी`).
 - **Browser Local Storage Database**: Automatically saves created biodatas with a `VVH-XXXXXX` Pass Code in `localStorage` (`vivah_local_biodatas_v1`) so you can search and reload them anytime under **My Biodatas**.
 - **Owner Template Studio**: Click **Template Studio** in the footer (PIN: `vivah2026`) to upload custom ready-made templates or hide/restore built-in themes.
+
+
+<img width="1902" height="870" alt="image" src="https://github.com/user-attachments/assets/3038348d-a871-49c5-9b32-827525b29989" />
+
