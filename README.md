@@ -1,3 +1,7 @@
+
+Live Website: https://vivah-biodata-builder.vercel.app
+
+
 # Vivah — Indian Marriage Biodata Builder (HTML, CSS, JS & Bootstrap 5)
 
 A **100% standalone HTML, CSS, Vanilla JavaScript, and Bootstrap 5** web application with **zero npm dependencies, zero build tools, and zero external PDF/icon modules**.
@@ -61,4 +65,15 @@ Double-click `index.html` to open it directly in Chrome, Edge, Firefox, or Safar
 
 
 <img width="1902" height="870" alt="image" src="https://github.com/user-attachments/assets/3038348d-a871-49c5-9b32-827525b29989" />
+
+<img width="1896" height="867" alt="image" src="https://github.com/user-attachments/assets/b23e9519-2930-41a3-8d89-c962ff243821" />
+
+<img width="1901" height="870" alt="image" src="https://github.com/user-attachments/assets/bca8ab42-1b01-4b27-8273-4438bb90081a" />
+
+<img width="1230" height="867" alt="image" src="https://github.com/user-attachments/assets/a81fdb49-59f6-4f7f-b08e-04af840b863b" />
+
+<img width="746" height="813" alt="image" src="https://github.com/user-attachments/assets/2bd0e16d-b226-4068-ac0c-84e818b71598" />
+
+<img width="1238" height="871" alt="image" src="https://github.com/user-attachments/assets/5a9c766b-cc5e-4309-b45a-91e234cf6b02" />
+
 
